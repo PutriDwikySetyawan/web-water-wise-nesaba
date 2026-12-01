@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Water Wise - Nesaba: website edukasi untuk memperkirakan dan menganalisis penggunaan air di lingkungan SMK Negeri 1 Bangil.">
+
+    <title>Water Wise - Nesaba</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="droplets"></i>
+                </div>
+                <div>Water Wise <span>Nesaba</span></div>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Buka menu">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Beranda</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#titik-air" class="nav-link">Titik Air</a>
+                <a href="#kalkulator" class="nav-link">Kalkulator</a>
+                <a href="#tips" class="nav-link">Tips Hemat Air</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <i data-lucide="droplet" width="14" height="14"></i>
+                    Water Monitoring System - Nesaba
+                </span>
+
+                <h1 class="hero-title">
+                    Bijak Menggunakan Air,
+                    <span>Jaga Masa Depan.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Kenali dan hitung penggunaan air di lingkungan
+                    SMK Negeri 1 Bangil. Melalui Water Wise, kita
+                    dapat mengetahui perkiraan konsumsi air dan
+                    mulai membiasakan penggunaan air secara bijak.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#kalkulator" class="btn btn-primary">
+                        Mulai Menghitung
+                        <i data-lucide="arrow-right" width="16" height="16"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-panel">
+                    <i data-lucide="droplets"></i>
+                </div>
+
+                <div class="hero-floating-card">
+                    <div class="floating-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <div class="floating-text">
+                        <strong>07.00 – 15.00 WIB</strong>
+                        <small>Periode pengamatan</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= TENTANG ================= -->
+    <section class="section" id="tentang">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Tentang Project</span>
+                <h2 class="section-title">Mengenal Water Wise</h2>
+                <p class="section-description">
+                    Website untuk membantu menganalisis penggunaan
+                    air di lingkungan sekolah.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>Apa itu Water Wise?</h3>
+
+                <p>
+                    Water Wise merupakan website edukasi yang
+                    dibuat untuk memperkirakan dan menganalisis
+                    penggunaan air di lingkungan SMK Negeri 1 Bangil.
+                </p>
+
+                <p>
+                    Pengamatan dilakukan pada pukul 07.00 sampai
+                    15.00 dengan memperhatikan beberapa titik
+                    penggunaan air di sekolah.
+                </p>
+
+                <p>
+                    Hasil perhitungan dapat digunakan untuk
+                    meningkatkan kesadaran warga sekolah agar
+                    menggunakan air dengan lebih bijak.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= TITIK PENGAMATAN AIR ================= -->
+    <section class="section" id="titik-air">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Titik Pengamatan</span>
+                <h2 class="section-title">Lokasi Penggunaan Air</h2>
+                <p class="section-description">
+                    Terdapat empat titik pengamatan penggunaan air
+                    di lingkungan sekolah.
+                </p>
+            </div>
+
+            <div class="location-grid">
+
+                <!-- TAMAN -->
+                <div class="location-card">
+                    <div class="location-content">
+                        <div class="tip-icon">
+                            <i data-lucide="sprout"></i>
+                        </div>
+                        <span class="location-number">TITIK 01</span>
+                        <h3 class="location-title">Penyiraman Taman</h3>
+                        <p class="location-description">
+                            Penggunaan air untuk menyiram tanaman
+                            dan menjaga kebersihan area taman sekolah.
+                        </p>
+                        <div class="location-footer">
+                            <span class="location-tag">Pengguna: Petugas taman</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TOILET -->
+                <div class="location-card">
+                    <div class="location-content">
+                        <div class="tip-icon">
+                            <i data-lucide="bath"></i>
+                        </div>
+                        <span class="location-number">TITIK 02</span>
+                        <h3 class="location-title">Toilet</h3>
+                        <p class="location-description">
+                            Penggunaan air untuk kebutuhan toilet,
+                            termasuk penggunaan air saat menyiram
+                            atau melakukan flush.
+                        </p>
+                        <div class="location-footer">
+                            <span class="location-tag">Pengguna: Warga sekolah</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WASTAFEL -->
+                <div class="location-card">
+                    <div class="location-content">
+                        <div class="tip-icon">
+                            <i data-lucide="hand"></i>
+                        </div>
+                        <span class="location-number">TITIK 03</span>
+                        <h3 class="location-title">Wastafel</h3>
+                        <p class="location-description">
+                            Penggunaan air untuk kegiatan mencuci
+                            tangan sebelum dan sesudah beraktivitas.
+                        </p>
+                        <div class="location-footer">
+                            <span class="location-tag">Pengguna: Warga sekolah</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TEMPAT WUDU -->
+                <div class="location-card">
+                    <div class="location-content">
+                        <div class="tip-icon">
+                            <i data-lucide="droplets"></i>
+                        </div>
+                        <span class="location-number">TITIK 04</span>
+                        <h3 class="location-title">Tempat Wudu</h3>
+                        <p class="location-description">
+                            Penggunaan air untuk kegiatan berwudu
+                            oleh warga sekolah.
+                        </p>
+                        <div class="location-footer">
+                            <span class="location-tag">Pengguna: Warga sekolah</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+     <!-- ================= KALKULATOR ================= -->
+    <section class="section calculator-section" id="kalkulator">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Kalkulator Air</span>
+                <h2 class="section-title">Hitung Penggunaan Air</h2>
+                <p class="section-description">
+                    Masukkan hasil pengamatan untuk memperkirakan
+                    penggunaan air di lingkungan sekolah.
+                </p>
+            </div>
+
+            <div class="calculator-wrapper">
+
+                <!-- KOLOM FORM -->
+                <div class="calculator-card">
+
+                    <div class="card-heading">
+                        <h3>Data Pengamatan</h3>
+                        <p>
+                            Periode pengamatan:
+                            <strong>07.00 – 15.00 WIB</strong>
+                        </p>
+                        <p>
+                            Pilih tempat pengamatan, isi datanya, lalu tambahkan ke daftar.
+                            Ulangi untuk tempat yang lain. Angka desimal boleh memakai koma
+                            (contoh: 0,5).
+                        </p>
+                    </div>
+
+                    <!-- FORM INPUT SATU TEMPAT -->
+                    <form id="formKalkulator" novalidate>
+                        <div class="calculator-group">
+                            <h3>Input Data</h3>
+
+                            <div class="form-group">
+                                <label class="form-label" for="tempat">Tempat pengamatan</label>
+                                <select class="form-control" id="tempat">
+                                    <option value="taman">Penyiraman Taman</option>
+                                    <option value="toilet">Toilet</option>
+                                    <option value="wastafel">Wastafel</option>
+                                    <option value="wudhu">Tempat Wudu</option>
+                                </select>
+                                <span class="form-hint" id="petunjukTempat"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="debit" id="lblDebit">Debit air (liter/menit)</label>
+                                    <input class="form-control" type="text" inputmode="decimal" id="debit" autocomplete="off" placeholder="Contoh: 5">
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="durasi" id="lblDurasi">Durasi (menit)</label>
+                                    <input class="form-control" type="text" inputmode="decimal" id="durasi" autocomplete="off" placeholder="Contoh: 15">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="frekuensi" id="lblFrekuensi">Frekuensi per hari</label>
+                                    <input class="form-control" type="text" inputmode="decimal" id="frekuensi" autocomplete="off" placeholder="Contoh: 2">
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="pengguna" id="lblPengguna">Jumlah pengguna per hari</label>
+                                    <input class="form-control" type="text" inputmode="decimal" id="pengguna" autocomplete="off" placeholder="Contoh: 500">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="volumeHarian">Volume harian (hasil)</label>
+                                <input class="form-control" type="text" id="volumeHarian" value="0 m³" readonly>
+                                <span class="form-hint" id="volumeLiter">= 0 liter per hari</span>
+                            </div>
+
+                            <p class="form-message" id="pesanForm" role="alert"></p>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i data-lucide="plus" width="16" height="16"></i>
+                                Tambah / Perbarui Data
+                            </button>
+                        </div>
+                    </form>
+
+
+                    <!-- DAFTAR DATA YANG SUDAH DIISI (diisi oleh script.js) -->
+                    <div class="calculator-group">
+                        <h3>Daftar Data Pengamatan</h3>
+                        <div class="data-list" id="daftarData"></div>
+                    </div>
+
+
+                    <!-- PENGATURAN PERHITUNGAN -->
+                    <div class="calculator-group">
+                        <h3>Pengaturan Perhitungan</h3>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="hariBulan">Jumlah hari sekolah per bulan</label>
+                                <input class="form-control" type="text" inputmode="decimal" id="hariBulan" value="24" autocomplete="off">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="tarifAir">Tarif air per m³ (Rupiah)</label>
+                                <input class="form-control" type="text" inputmode="decimal" id="tarifAir" value="6000" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                    <label class="form-label" for="konstantaC">Angka meteran awal (m³)</label>
+                    <input class="form-control" type="text" inputmode="decimal" id="konstantaC" value="0" autocomplete="off">
+                    <span class="form-hint">
+                        Isi dengan angka yang tertera di meteran air saat pengamatan dimulai.
+                        Kalau tidak ada meteran atau ingin dihitung dari nol, biarkan 0.
+                    </span>
+                </div>
+                    </div>
+
+                    <button type="button" id="btnHitung" class="btn btn-primary btn-block">
+                        <i data-lucide="calculator" width="16" height="16"></i>
+                        Hitung Penggunaan Air
+                    </button>
+
+                </div>
+
+
+                <!-- KOLOM HASIL -->
+                <div class="result-card">
+
+                    <!-- hasil perhitungan (diisi oleh script.js) -->
+                    <div class="result-section" id="hasil">
+                        <h3>Hasil Perhitungan</h3>
+
+                        <p>
+                            Hasil penggunaan air akan ditampilkan
+                            setelah data pengamatan dihitung.
+                        </p>
+                    </div>
+
+                    <!-- simulasi penghematan -->
+                    <div class="simulation-box" id="simulasi" hidden>
+                        <h4>Simulasi Penghematan</h4>
+                        <p>Geser slider untuk melihat dampak jika penggunaan air dikurangi.</p>
+
+                        <label for="sliderHemat">
+                            Target penghematan: <strong id="nilaiSlider">20%</strong>
+                        </label>
+                        <input type="range" id="sliderHemat" min="0" max="50" step="5" value="20">
+
+                        <div class="simulation-result" id="hasilSimulasi"></div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= TIPS ================= -->
+    <section class="section" id="tips">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">Ayo Hemat Air</span>
+                <h2 class="section-title">Tips Menghemat Air di Sekolah</h2>
+                <p class="section-description">
+                    Kebiasaan sederhana yang bisa dilakukan
+                    seluruh warga sekolah.
+                </p>
+            </div>
+
+            <!-- filter kategori tips -->
+            <div class="tips-filter">
+                <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+                <button type="button" class="filter-btn" data-filter="umum">Umum</button>
+                <button type="button" class="filter-btn" data-filter="taman">Taman</button>
+                <button type="button" class="filter-btn" data-filter="toilet">Toilet</button>
+                <button type="button" class="filter-btn" data-filter="wastafel">Wastafel</button>
+                <button type="button" class="filter-btn" data-filter="wudhu">Tempat Wudu</button>
+            </div>
+
+            <p class="tips-info" id="tipsInfo"></p>
+
+            <!-- kartu tips (diisi oleh script.js) -->
+            <div class="tips-grid" id="tipsGrid"></div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">Water Wise - Nesaba</div>
+
+            <p class="footer-description">
+                Bijak menggunakan air untuk lingkungan
+                sekolah yang lebih baik.
+            </p>
+
+            <div class="footer-bottom">
+                &copy; 2026 Water Wise - SMK Negeri 1 Bangil
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- LIBRARY ICON -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JAVASCRIPT UTAMA -->
+    <script src="js/script.js"></script>
+
+    <script>
+        // tampilkan semua ikon lucide
+        lucide.createIcons();
+
+        // buka-tutup menu di tampilan HP
+        const tombolMenu = document.querySelector('.nav-toggle');
+        const menuNav = document.querySelector('.nav-menu');
+        const semuaLink = document.querySelectorAll('.nav-link');
+
+        tombolMenu.addEventListener('click', () => {
+            menuNav.classList.toggle('active');
+        });
+
+        // tutup menu setelah salah satu link diklik
+        semuaLink.forEach(link => {
+            link.addEventListener('click', () => {
+                menuNav.classList.remove('active');
+            });
+        });
+
+        // tandai menu yang aktif sesuai posisi scroll
+        const semuaSection = document.querySelectorAll('section[id]');
+
+        window.addEventListener('scroll', () => {
+            let posisi = window.scrollY + 140;
+
+            semuaSection.forEach(section => {
+                if (posisi >= section.offsetTop && posisi < section.offsetTop + section.offsetHeight) {
+                    semuaLink.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === '#' + section.id);
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
